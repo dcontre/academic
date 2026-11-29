@@ -1,6 +1,5 @@
 ---
-title: 'Chronology, Continuity, and Hiatus: Radiocarbon Dating of Monumental Mudbrick
-  Architecture in Peru’s Chicama Valley'
+title: 'Chronology, Continuity, and Hiatus: Radiocarbon Dating of Monumental Mudbrick Architecture in Peru’s Chicama Valley'
 authors:
 - Benjamin R. Vining
 - Daniel A. Contreras
