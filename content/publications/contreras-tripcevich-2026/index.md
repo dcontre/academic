@@ -13,4 +13,9 @@ doi: 10.1007/978-3-032-24365-2_39
 tags: 
 - Peru
 - obsidian
+featured: true
+image:
+  caption: 'Results of compositional analyses of obsidian artifacts from the Central Andes, 1977–2022 (n = 8052).'
+  focal_point: ""
+  preview_only: false
 ---
